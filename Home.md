@@ -10,6 +10,9 @@ The set of tools, originally published in [Rice Galaxy](https://doi.org/10.1093/
 
 ## Tools implemented
 
+The SNP data tools are now accessible at [CropGalaxy](http://cropgalaxy.excellenceinbreeding.org/). _It is expected that the participant already knows how to use the GALAXY bioinformatics platform._
+<br/>
+
 There are 8 tools and 4 rice genomes (indica [IR64](https://doi.org/10.1038/s41597-020-0438-2), aus [N22](https://doi.org/10.1038/s41588-018-0040-0), tropical japonica [Azucena](https://doi.org/10.1038/s41597-020-0438-2), temperate japonica [Nipponbare](https://doi.org/10.1186/1939-8433-6-4); all with mRNA predictions but gene annotation only for Nipponbare) installed in this tool section.
 <br/>
 
@@ -37,6 +40,9 @@ I have a list of genes from a small QTL (or from a gene expression study) and I 
 ***
 
 ### 1. Reverse genetics - : from a trait to a list of candidate genes across genomes  
+The objectives of this exercise are to (1) find a set of candidate genes that are annotated with a particular function or trait of interest in a well-annotated reference genome (in rice, Nipponbare), and (2) find corresponding candidate genes (putative orthologues) in another rice genome that is of lower quality of annotation (in this exercise, N22) via sequence alignment.
+<br/>
+
 Let's find a list of candidate genes for the *flowering* trait in the N22 genome.  
 
 Steps and tools to use  
@@ -48,7 +54,7 @@ Steps and tools to use
 <br/>
 <br/>
 
-Inspect the output, this should be a table of genes that have the search term in their respective annotations.  
+Inspect the output, this should be a table of genes that have the search term in their respective annotations (usually the last column of the output table).  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png" width="750">
 <br/>
