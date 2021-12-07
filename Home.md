@@ -88,13 +88,15 @@ Expected output would be the alignment (in [PSL](https://genome.ucsc.edu/FAQ/FAQ
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-3_findseq_blat_NB-N22_flowering.txt)
 <br/>
 
-4. Post process to improve the alignment results and reduce the number of candidates from N22.  
+4. Post process to improve the alignment results and reduce the number of candidates from N22. This is usually done by (1) increasing the cutoff % alignment length, (2) reducing the number of mismatches allowed, and (3) reducing the number of gaps allowed in the alignment.
 <br/>
 
-**Blat-align-filter** – though optional, this increases alignment stringency. For this step, use the output from the **Find-seq** step.  
+**Blat-align-filter** – though optional, this increases alignment stringency. In the example below, the parameters used are at least 90% aligned length, maximum 10 mismatches, max of 3 gaps in the query or target sequences, For this step, use the output from the **Find-seq** step.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04a_blatalnfilt.png" width="750">
 <br/>
+<br/>
+**We need to do some table edits using Galaxy tools.**
 <br/>
 
 **Text Manipulation -> Remove beginning** (1st 5 lines), use the output of the **Blat-align-filter** if you filtered, OR the output from **Find-seq** step if you did not filter.  
@@ -110,7 +112,8 @@ Expected output:
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-4_findseq_blat_NB-N22_flowering_filter_remove.txt)
 <br/>
 
-5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select **built-in gene database** *O. sativa* N22 mRNA for this.  
+5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment.
+Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select **built-in gene database** *O. sativa* N22 mRNA for this.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_getsubseq.png" width="750">
 <br/>
@@ -138,11 +141,11 @@ QTLs were identified in from a biparental cross where the donor parent is of var
 <br/>
 <br/>
 
-From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with base locations anchored to the Nipponbare genome:  
+From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with nucleotide base locations anchored to the Nipponbare genome:  
 
     * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
     * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414-22831782  
-In the following example, **qDTF2.2** was chosen for analysis. We will lift the coordinates of the QTL from Nipponbare to N22 genome using the tool **Liftover_via_SNP**.  
+In the following example, **qDTF2.2** was chosen for analysis. We will "lift" the coordinates of the QTL from Nipponbare to N22 genome (LIFT-OVER) using the tool **Liftover_via_SNP**.  We are fairly confident of the liftover results due to generally good collinearity across the genomes of different rice accessions/cultivars/varieties.
 <br/>
 
 1. **Liftover_via_SNP**: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica). 
@@ -184,7 +187,7 @@ Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTAN
 <br/>
 <br/>
 
-:warning:  **BE AWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO INHERENT VARIATIONS ACROSS GENOMES AND ASSEMBLY ERRORS!**
+:warning:  **BEWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO SEQUENCE VARIATIONS ACROSS GENOMES, AND POSSIBLE ASSEMBLY ERRORS!**
 <br/>
 <br/>
 
