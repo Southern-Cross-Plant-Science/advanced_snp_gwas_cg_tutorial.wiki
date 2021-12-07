@@ -1,5 +1,5 @@
 Welcome to the advanced_snp_gwas_cg_tutorial wiki!
-# BCC2020 Galaxies for Crops SNP Data Tools Tutorials
+# Advanced SNPs to GWAS to candidate genes Tutorials
 ## Introduction
 
 SNP Data Tools implement solutions for easy identification of candidate genes for traits of interest in rice.
