@@ -125,6 +125,8 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 <br/>
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-5_getsubseq_mRNA_N22.fasta)
 <br/>
+_ **You now have a list of N22-specific candidate orthologues for the flowering trait, and their respective sequences that could be further studied experimentally using functional genomic approaches and gene expression analyses.**_
+<br/>
 
 ***
 
