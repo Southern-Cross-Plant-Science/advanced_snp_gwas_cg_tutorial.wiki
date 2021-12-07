@@ -125,7 +125,7 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 <br/>
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-5_getsubseq_mRNA_N22.fasta)
 <br/>
-_ **You now have a list of N22-specific candidate orthologues for the flowering trait, and their respective sequences that could be further studied experimentally using functional genomic approaches and gene expression analyses.**_
+ **You now have a list of N22-specific candidate orthologues for the flowering trait, and their respective sequences that could be further studied experimentally using functional genomic approaches and gene expression analyses.**
 <br/>
 
 ***
@@ -185,7 +185,7 @@ Post-filtering result after 90% match filter...
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-1-1_liftover_qdtf22_NB-N22_fil90pct.txt)
 <br/>
 
-Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTANGLES**), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted coordinates of the QTL in the target genome.  
+Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTANGLES**), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted-over coordinates of the QTL in the target genome.  
 <br/>
 <br/>
 
@@ -257,7 +257,7 @@ You expect a stringent hits list of N22 mRNA and their annotation, based on exis
 <br/>
 <br/>
 
-6. Post-process results: For next steps; **Text Manipulation**   
+6. Post-process results: For the next steps, we need to edit the table output for the next steps using the toolset **Text Manipulation**   
 
 **Cut** (c14)  
 <br/>
@@ -295,7 +295,8 @@ EXPECTED RESULTS: The unique gene ID list (in context of Nipponbare) below...
 
 ### 3. Enrichment/over-representation analysis: from a list of candidate genes to biological hypotheses  
 <br/>
-
+This is the most common analysis step done after obtaining a list of candidate genes, in order to further narrow down the list of candidates for further characterization. It essentially answers the question: Is a particular gene (and its annotated function) found in my candidate gene list rare or commonly occuring in the genome? 
+<br/>
 1. Enrichment analysis (Nipponbare genome-based)  
 Using as input a subset list of Nipponbare genes, and a ranking column (e.g. expression value, -logPvalue, your ranking), we can find biological themes that are over-represented (enriched) in this list.  
 We use the QTL gene list from the previous exercise (**qDTF2.2** , 149 genes), from the previous exercise steps **2.4 - 2.7** (the optional steps).  
@@ -369,6 +370,8 @@ QTARO
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/ea_fgsea2_QTARO.txt)
 <br/>
 
+**You now have a narrower list of candidate genes based on over-representation analysis.**
+<br/>
 
 ***
 :smiley:
