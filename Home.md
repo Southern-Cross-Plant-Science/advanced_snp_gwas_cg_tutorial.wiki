@@ -2,7 +2,7 @@ Welcome to the advanced_snp_gwas_cg_tutorial wiki!
 # Advanced SNPs to GWAS to candidate genes Tutorials
 ## Introduction
 
-SNP Data Tools implement solutions for easy identification of candidate genes for traits of interest in rice.
+SNP Data Tools implement solutions for easy identification of candidate genes for traits of interest in cultivated rice.
 
 A long-standing issue in rice molecular genetics/breeding is the failure of trait-linked molecular markers and genes to work across rice varieties, due to the deep population structure and genome variation between different rice varietal groups.
 
