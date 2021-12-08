@@ -6,11 +6,11 @@ SNP Data Tools implement solutions for easy identification of candidate genes fo
 
 A long-standing issue in rice molecular genetics/breeding is the failure of trait-linked molecular markers and genes to work across rice varieties, due to the deep population structure and genome variation between different rice varietal groups.
 
-The set of tools, originally published in [Rice Galaxy](https://doi.org/10.1093/gigascience/giz156) and now updated, enables the inspection of genes/markers/QTLs across representative rice varietal groups, to aid in the design of markers and identification of alleles across rice varieties.
+The set of tools, rice-specific sequences and annotation information [originally published in [Rice Galaxy](https://doi.org/10.1093/gigascience/giz156) and now updated], enables the inspection of genes/markers/QTLs across representative rice varietal groups, to aid in the design of markers and identification of alleles across rice varieties.
 
 ## Tools implemented
 
-The SNP data tools are now accessible at [CropGalaxy](http://cropgalaxy.excellenceinbreeding.org/). _It is expected that the participant already knows how to use the GALAXY bioinformatics platform._
+The SNP data tools are now accessible at [CropGalaxy](http://cropgalaxy.excellenceinbreeding.org/). _This tutorial assumes that the participant already knows how to use the GALAXY bioinformatics platform._
 <br/>
 
 There are 8 tools and 4 rice genomes (indica [IR64](https://doi.org/10.1038/s41597-020-0438-2), aus [N22](https://doi.org/10.1038/s41588-018-0040-0), tropical japonica [Azucena](https://doi.org/10.1038/s41597-020-0438-2), temperate japonica [Nipponbare](https://doi.org/10.1186/1939-8433-6-4); all with mRNA predictions but gene annotation only for Nipponbare) installed in this tool section.
@@ -30,7 +30,7 @@ Nipponbare annotations came from the efforts of [RGAP7](http://rice.plantbiology
 1. **Reverse genetics**  
 I’m interested in a trait and I wish to have a list of candidate genes to go after (preferably in a closely related variety).  
 2. **Forward genetics**  
-I have a QTL from a biparental cross, mapped using markers from the reference (Nipponbare) genome, how does the QTL *look* like in another genome that’s closely related to my material?  
+I have a QTL from a biparental cross, mapped using markers from the reference (Nipponbare) genome, how does the QTL *"look"* like in another genome that’s closely related to my material?  
 3. **Enriched/over-represented biological theme(s)** from a selected list of genes  
 I have a list of genes from a small QTL (or from a gene expression study) and I wish to know more of the biology behind this gene list.  
 
@@ -40,7 +40,7 @@ I have a list of genes from a small QTL (or from a gene expression study) and I 
 ***
 
 ### 1. Reverse genetics - : from a trait to a list of candidate genes across genomes  
-The objectives of this exercise are to (1) find a set of candidate genes that are annotated with a particular function or trait of interest in a well-annotated reference genome (in rice, Nipponbare), and (2) find corresponding candidate genes (putative orthologues) in another rice genome that is of lower quality of annotation (in this exercise, N22) via sequence alignment.
+The objectives of this exercise are to (1) find a set of candidate genes that are associated with a particular function or trait of interest in a well-annotated reference genome (in rice, Nipponbare), and (2) find corresponding candidate genes (putative orthologues) in another rice genome that is of lower quality of annotation (in this exercise, N22) via sequence alignment.
 <br/>
 
 Let's find a list of candidate genes for the *flowering* trait in the N22 genome.  
@@ -74,7 +74,7 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-2_getsubseq_NB_flowering.fasta)
 <br/>
 
-3. **Find-seq** : This is essentially alignment (using the software [blat](https://genome.cshlp.org/content/12/4/656)) of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
+3. **Find-seq** : This is essentially a sequence alignment (using the software [blat](https://genome.cshlp.org/content/12/4/656)) of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
 <br/>
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq.png" width="750">
@@ -125,9 +125,11 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 <br/>
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-5_getsubseq_mRNA_N22.fasta)
 <br/>
- **You now have a list of N22-specific candidate orthologues for the flowering trait, and their respective sequences that could be further studied experimentally using functional genomic approaches and gene expression analyses.**
+**You now have a list of N22-specific candidate orthologues for the flowering trait, and their respective sequences that could be further studied experimentally using functional genomic approaches and gene expression analyses.**
 <br/>
-
+<br/>
+:information_source:**ON YOUR OWN, repeat the exercise, by changing your trait of interest to search, and using another variety genome to search for orthologues.**
+<br/>
 ***
 
 ### 2. Forward genetics: From QTLs to candidate genes across genomes  
@@ -143,7 +145,7 @@ QTLs were identified in from a biparental cross where the donor parent is of var
 <br/>
 <br/>
 
-From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with nucleotide base locations anchored to the Nipponbare genome:  
+From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with nucleotide base positions anchored to the Nipponbare genome:  
 
     * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
     * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414-22831782  
