@@ -150,7 +150,9 @@ From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, w
     * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414-22831782  
 In the following example, **qDTF2.2** was chosen for analysis. We will "lift" the coordinates of the QTL from Nipponbare to N22 genome (LIFT-OVER) using the tool **Liftover_via_SNP**.  We are fairly confident of the liftover results due to generally good collinearity across the genomes of different rice accessions/cultivars/varieties.
 <br/>
-
+<br/>
+**:information_source: YOU CAN REPEAT THE ENTIRE EXERCISE USING THE OTHER QTL, qDTY11.2**
+<br/>
 1. **Liftover_via_SNP**: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica). 
 Select Nipponbare as the **source genome**.  
 Type in the coordinates of the QTL: **chromosome (from the source genome), left SNP position (start) and right SNP position (end) coordinates** in the tool's form EXACTLY as it appears above (especially the Chromosome name!).  
@@ -186,7 +188,7 @@ Post-filtering result after 90% match filter...
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-1-1_liftover_qdtf22_NB-N22_fil90pct.txt)
 <br/>
 
-Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTANGLES**), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted-over coordinates of the QTL in the target genome.  
+Copy the lower bound of Left (column 16) and and upper of the Right alignment (col 17, **IN LIGHT BLUE RECTANGLES**), from the filtered alignment output above (**Chr02:22947842-23769036**). This is now the lifted-over coordinates of the QTL in the target genome.  
 <br/>
 <br/>
 
@@ -195,7 +197,7 @@ Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTAN
 <br/>
 
 2. **Get genes by region(s)/IDs** : To extract the genes in the QTL from N22 mRNA; use the lower & upper bound of the lift-over results.  
-Again, in the prior example **qDTF2.2**, this is **Chr02:22947842–23769036** .  
+Again, in the prior example **qDTF2.2**, this is **Chr02:22947842-23769036** .  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn.png" width="750">
 <br/>
@@ -226,7 +228,7 @@ EXPECTED OUTPUT. We now have the sequences of **149 genes (mRNA)** within the li
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-3_getsubseq_N22.fasta)
 <br/>
 
-:information_source: **The next steps are OPTIONAL in real-wold analysis. Usually, you would annotate these sequences against NCBI databases or other sources. For this tutorial, to quickly know more about the putative functions of these N22 genes, we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
+:information_source: **The next steps are OPTIONAL in real-world analysis. Usually, you would annotate these sequences against NCBI databases or other sources. For this tutorial, to quickly know more about the putative functions of these N22 genes, we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
 <br/>
 <br/>
 
