@@ -138,12 +138,15 @@ In this section, we will use published QTL mapping data from Yadav et al 2019, h
 <br/>
 <br/>
 
-QTLs were identified in from a biparental cross where the donor parent is of variety group aus (Yadav et al. table 5 below). However, the markers used were anchored to the temperate japonica Nipponbare genome.   
+QTLs were identified in from a biparental cross where the donor parent is of variety group aus (Yadav et al. QTL map and table 5 below). However, the markers used were anchored to the temperate japonica Nipponbare genome. The QTL map from the publication shows the location of the regions in the Nipponbare chromosomes.
+<br/>
+<br/>
+<img src="https://github.com/Southern-Cross-Plant-Science/advanced_snp_gwas_cg_tutorial/blob/7bd97fa155e535832793d1850126c547e46534e2/41598_2019_50880_Fig3_qtlMap.png" width="750" >
+<br/>
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_tab5.png" width="600" >
 <br/>
 <br/>
-
 From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with nucleotide base positions anchored to the Nipponbare genome:  
 
     * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
