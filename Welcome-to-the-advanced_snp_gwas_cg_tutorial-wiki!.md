@@ -1,4 +1,3 @@
-Welcome to the advanced_snp_gwas_cg_tutorial wiki!
 # Advanced SNPs to GWAS to candidate genes Tutorials
 ## Introduction
 
