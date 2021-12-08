@@ -118,7 +118,7 @@ Use the output from the **Text Manipulation -> Remove beginning**, use gene ID *
 <br/>
 <br/>
 
-Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candidates.  
+Expected output: 8 mRNA sequences for N22 genes that aligns with the 23 Nipponbare candidates.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_output.png" width="400">
 <br/>
